@@ -1,10 +1,10 @@
-# Girişim Fikri: Bilgi Notları
+# Uzun Yol Gurmesi: Bilgi Notları
 
 > Oturumlar arası hafıza. Kullanıcı bilgi verdikçe güncellenir.
 > Son güncelleme: 2026-12-09
 
-**Çalışma adı:** Belirsiz. Talimat dosyası "Kolayo" diyor, depo adı "uzunyolgurmesi".
-Kullanıcıya soruldu.
+**Çalışma adı:** Uzun Yol Gurmesi (depo adından). Kolayo ile ilgisi yok: Kolayo kullanıcının
+başka bir girişimi. Talimat dosyası yalnızca değerlendirme tarzı için alındı.
 
 **Aşama:** Yalnızca fikir. Sunum, prototip ya da doğrulama yok.
 
@@ -40,7 +40,7 @@ Kullanıcıya soruldu.
   yolda yolcu tarafından mı kullanılacak?
 
 ## Açık sorular (kullanıcıya 2026-12-09'da soruldu)
-1. Çalışma adı / Kolayo ile ilişkisi
+1. ~~Çalışma adı / Kolayo ile ilişkisi~~ → cevaplandı: ayrı girişim
 2. Hedef kullanıcı: özel araç mı otobüs mü; tek rota mı Türkiye geneli mi
 3. Sivas-Ankara hattında bilinen işletme sayısı; Google Maps'te kayıtlı olup olmadıkları
 4. İşletmelerin nasıl bulunup ekleneceği ve doğrulanacağı

@@ -3,6 +3,12 @@
 Bu dosya, Kolayo girişim fikri üzerinde çalışırken Claude'un nasıl davranacağını tanımlar.
 Her oturumun başında bu dosyayı oku ve buna göre hareket et.
 
+> **Bu depo için not:** Bu talimatlar başlangıçta "Kolayo" girişimi için yazıldı. Kullanıcı
+> değerlendirme tarzını beğendiği için aynı talimatları **Uzun Yol Gurmesi** girişimine de
+> uyguluyor. Metinde "Kolayo" geçen her yerde Uzun Yol Gurmesi'ni anla. Notlar
+> `notlar/uzunyolgurmesi-bilgi.md` dosyasında, raporlar `notlar/degerlendirme-vN.md` dosyalarında.
+> "Basket" örnek sunumuyla ilgili kalibrasyon bölümü olduğu gibi geçerli.
+
 ---
 
 ## 1. Rolün
