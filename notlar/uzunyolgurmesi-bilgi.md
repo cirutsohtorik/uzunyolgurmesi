@@ -26,10 +26,16 @@ başka bir girişimi. Talimat dosyası yalnızca değerlendirme tarzı için al�
 - Google reklamları (AdSense / AdMob).
 
 ## Ekip
-- _(bilinmiyor)_
+- **Eşref**: iş tarafı. Avukat. Fikri ortaya atan kişi. Kullanıcı onu "işletme konusunda uzman
+  babam" diye tanıttı; Eşref'in baba olduğu varsayılıyor, teyit edilmedi. İşletme
+  uzmanlığının neye dayandığı belirsiz.
+- **Can**: geliştirme tarafı. Bilgisayar mühendisliği öğrencisi. Bu oturumda konuşulan kişi.
+- Bilinmeyenler: ayrılabilecek haftalık saat, Can'ın mobil/web/backend deneyimi, saha
+  operasyonu ve işletmelere satışı kimin yapacağı, ortaklık payları.
 
 ## Kurucunun verdiği kararlar
-- _(henüz yok; gelir modeli şimdilik bir tercih, kesin karar olarak belirtilmedi)_
+- Görev dağılımı: iş soruları Eşref'e, teknik sorular Can'a gidiyor.
+- _(gelir modeli şimdilik bir tercih, kesin karar olarak belirtilmedi)_
 
 ## İlk izlenimde öne çıkan riskler (ayrıntılı değerlendirme yapılmadı)
 - Yalnızca reklamdan gelir elde etmek için çok yüksek trafik gerekir; niş bir kullanım için zor.
@@ -46,5 +52,5 @@ başka bir girişimi. Talimat dosyası yalnızca değerlendirme tarzı için al�
 4. İşletmelerin nasıl bulunup ekleneceği ve doğrulanacağı
 5. Google Maps'e göre farkın ne olduğu
 6. Neden reklam; işletmeden para alma seçeneği düşünüldü mü
-7. Ekip, teknik yetkinlik, ayrılabilecek zaman
+7. Ekip → kısmen cevaplandı (Eşref + Can); zaman ve yetkinlik detayları açık
 8. Amaç (inkübatör başvurusu mu, yan proje mi), zaman çizelgesi, bütçe
